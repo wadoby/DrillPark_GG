@@ -4,7 +4,8 @@ Scratchの方で公開しているマクロの一種です。
 ## 工程(Chromeのみ)
 [ファイル](https://github.com/wadoby/DrillPark_GG/blob/main/bookmarklet.js)を開きます
 Copy Raw Fileを選択します
-<img width="668" height="126" alt="Screenshot 2026-12-18 14 07 06" src="https://github.com/user-attachments/assets/a4cc164c-12c3-44d9-b645-f2a7cea51b53" />
+<img width="290" height="170" alt="Screenshot 2026-12-18 14 03 11" src="https://github.com/user-attachments/assets/83bf6a0d-876e-4be2-aa73-87edd8c55fe7" />
+
 
 Ctrl+Shift+Oを押します
 そうするとブックマーク一覧が開くはず
