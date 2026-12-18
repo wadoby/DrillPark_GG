@@ -1,6 +1,8 @@
 # ドリルパークマクロ
 Scratchの方で公開しているマクロの一種です。
 
+# 利用規約をお読みください!!![利用規約](https://github.com/wadoby/DrillPark_GG/blob/main/terms_of_service.md)
+
 ## 工程(Chromeのみ)
 [ファイル](https://github.com/wadoby/DrillPark_GG/blob/main/bookmarklet.js)を開きます
 Copy Raw Fileを選択します
